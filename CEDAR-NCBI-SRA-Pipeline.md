@@ -1,6 +1,6 @@
 ## Welcome to the CEDAR-to-NCBI SRA Data Submission Pipeline
 
-### Introduction**  
+### Introduction 
 
 The CEDAR-to-NCBI SRA data submission pipeline helps investigators and curators to edit and validate ontology-controlled metadata, and it provides a seamless interface to transmit SRA datasets to the NCBI SRA and BioSample repositories from the CEDAR Workbench. 
 
