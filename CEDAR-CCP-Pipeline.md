@@ -55,13 +55,13 @@ To indicate the metadata is ready to be indexed, set the "Ready to Index" value 
 
 You can change the metadata any time later on in the CEDAR Workbench. If the Ready to Index flag is `True`, DataMed will update the metadata on the next indexing pass. As long as the Ready to Index flag is not `True`, DataMed will ignore any changes.
 
-### 4) Verify your metadata is in DataMed
+### 4) Fill out our survey
+
+If you are willing to spend 5-10 minutes to help us greatly (less time than reading this!), please fill out the [voluntary survey](https://www.surveymonkey.com/r/ccp-metadata-survey). This is not required by NIH or the Cloud Credits Pilot, but it will help the developers of CEDAR immensely.
+
+### 5) Verify your metadata is in DataMed
 
 After a suitable time has passed (indexing can take up to two days), visit the DataMed web site to verify that your metadata has been added. You can look up your metadata entries in DataMed using the Digital Object Identifier you provided. Metadata from CEDAR will show a green CEDAR icon.
-
-### 5) Fill out our survey
-
-If you are willing to spend 5-10 minutes to help us greatly (less time than reading this!), please fill out the [voluntary survey](https://www.surveymonkey.com/r/cpp-metadata-survey). This is not required by NIH or the Cloud Credits Pilot, but it will help the developers of CEDAR immensely.
 
 ## Support and Contact
 
