@@ -6,6 +6,8 @@ This document explains how to describe your Digital Object(s) with the Cloud Cre
 
 The CCP metadata pipeline helps you submit complete and valid metadata about your digital objects, while (we hope) improving the quality and FAIRness of your metadata.
 
+You can get to this presentation at https://bitly.com/cedar-ccp-pipeline.
+
 ## Summary
 
 Just want to go do it? Here you go.
