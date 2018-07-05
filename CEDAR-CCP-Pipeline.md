@@ -67,7 +67,7 @@ After a suitable time has passed (indexing can take up to two days), visit the D
 
 ## Support and Contact
 
-Having trouble with the submission process through our pipeline? Please email any questions or problems to [our CCP support list](mailto:ccp_cedar_help@lists.stanford.edu) at ccp_cedar_help@lists.stanford.edu and we’ll help you sort it out.
+Having trouble with the submission process through our pipeline? Please email any questions or problems to [our CCP support list](mailto:ccp-cedar-help@lists.stanford.edu) at ccp-cedar-help@lists.stanford.edu and we’ll help you sort it out.
 
 If you have questions about individual fields on the metadata form, note the black ? icon at the right of any active field will have more information about that field. 
 
