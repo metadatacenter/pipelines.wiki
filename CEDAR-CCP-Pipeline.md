@@ -45,11 +45,23 @@ Your form will not be visible to anyone who isn't managing this process, unless 
 #### What do I need to fill out?
 The required fields are marked with a red asterisk. If you do not have some information, your entry can still be indexed, but your submission will not be complete until all the required fields are filled out. If you do not yet have a resolvable identifier for your data, you should be able to get one by creating it in a FigShare object, or obtaining it (for example, as the object location) from the native cloud environment that you used to create the object.
 
+For any section that you fill out, please enter as many of the values as you can. The more you fill out, the easier it will be for others to find, access, cite, and re-use your Digital Objects.
+
 We suggest you fill out a form for each of your Digital Objects. The sections of the form that need to be completed depend on the object being submitted; only fill out those sections and fields which describe your Digital Object. 
 
 If you have a few Digital Objects of different types, or a few Digital Objects that are very different, please consider filling out a form for each, as this will better represent your work. If this is too hard, fill out one form to describe your 'bag' of Digital Objects: just set the Composite Submission attribute to `True`, use the Distribution section to list each object, and fill out the rest of the fields to describe the whole bag. We recommend you have a resolvable identifier (a URL) for your whole bag, so that someone who wants more information can visit that web location to learn more.
 
-For any section that you fill out, please enter as many of the values as you can. The more you fill out, the easier it will be for others to find, access, cite, and re-use your Digital Objects.
+#### Hints and Tips
+
+*Finding your form* If you need to find your form again, look first in your Workspace (link at top left of CEDAR). If it isn't there, enter "CCP" into the search bar (top right) and click on each "CCP Digital Object Metadata" item, meanwhile looking at the information panel on the right to see if the date looks right. (If you just finished your changes, sorting by modification date will put your form at the top.) You can even open each form that you see until you find yours.
+
+*Rename your form* To make it easy to distinguish your form from other shared forms, rename it by adding the name of the digital object to the form's name. From your workspace, right-click or control-click on the icon for your form, and select "Rename" from the drop-down menu. 
+
+*Making many similar forms* If you have many forms to create, fill out one form and then make copies of it. From your workspace, right-click or control-click on the icon for your form, and select "Copy to…" from the drop-down menu. Definitely rename your copied forms to make it clear which one is which.
+
+*Share your forms* Want others to see your form? Share read access with everyone in CEDAR. From your workspace, right-click or control-click on the icon for your form, and select "Share" from the drop-down menu. A sharing dialog will pop up; you can enter the first few letters of "everybody", click on the Everybody group, then click on the plus button to the right of the group to add this sharing permission to the form (default is read access).  
+
+*Add editors* If you want someone else to help you fill out the form, you'll have to give them write permissions. Go the Share menu as described above, and start entering their account name into the bottom field. Click on their account name, then click the drop-down menu that says "can read" and select "can write" instead. Click on the 'plus' button to share writing privileges with them. If you have a group of people working together, use the `Group settings` link at the bottom of the Share dialog to create a group that can be used for CEDAR sharing.
 
 ### 3) Submit the metadata
 
