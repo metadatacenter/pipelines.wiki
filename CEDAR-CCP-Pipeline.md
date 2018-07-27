@@ -12,7 +12,8 @@ A shortcut for this presentation is https://bitly.com/cedar-ccp-pipeline.
 
 Just want to go do it? Here you go.
 
-1. Click on the Create CCP Digital Object Metadata link below this paragraph—[create an account](https://auth.metadatacenter.org/auth/realms/CEDAR/login-actions/registration?client_id=cedar-angular-app)/log in to CEDAR if you need to.
+1. Click on the Create CCP Digital Object Metadata link below this paragraph. 
+If it takes you to a CEDAR login page, create an account and log in to CEDAR if you need to.
 2. Fill out your metadata.
 3. Submit the metadata by setting the Ready to Index attribute at the top of the template to "True". 
 4. [Fill out the 5-minute survey](https://www.surveymonkey.com/r/ccp-metadata-survey)—this step is quite valuable, but not required by NIH or the Pilot Project. 
