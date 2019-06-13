@@ -10,7 +10,7 @@ To use this pipeline, you will need an account on the CEDAR Workbench. If you do
 
 ### Summary
 
-1- Click on this link [CEDAR-to-NCBI SRA Pipeline](https://cedar.metadatacenter.org/dashboard?folderId=https:%2F%2Frepo.metadatacenter.net%2Ffolders%2F5b604291-690e-46a4-a154-f295d06f656b). If you aren't already logged in, this will take you to the CEDAR login-in panel (see above).
+1- Click on this link [CEDAR-to-NCBI SRA Pipeline](https://cedar.metadatacenter.org/dashboard?folderId=https://repo.metadatacenter.net/folders/5b604291-690e-46a4-a154-f295d06f656b). If you aren't already logged in, this will take you to the CEDAR login-in panel (see above).
 
 2- If you are new user, you have to create an account.
 
