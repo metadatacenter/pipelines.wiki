@@ -1,4 +1,4 @@
-## Welcome to the CEDAR-to-NCBI Human Data Submission Pipeline
+## Welcome to the CEDAR-to-NCBI_Human Data Submission Pipeline
 
 ### Introduction 
 
