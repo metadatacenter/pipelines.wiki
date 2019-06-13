@@ -1,0 +1,1 @@
+Please see https://github.com/metadatacenter/pipelines/wiki/CEDAR_to_NCBI_Human-Pipeline for this content.
