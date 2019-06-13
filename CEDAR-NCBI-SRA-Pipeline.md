@@ -10,15 +10,15 @@ To use this pipeline, you will need an account on the CEDAR Workbench. If you do
 
 ### Summary
 
-1- Click on this link [CEDAR-to-NCBI SRA Pipeline](https://cedar.metadatacenter.org/dashboard?folderId=https:%2F%2Frepo.metadatacenter.net%2Ffolders%2Fe9eeb4a3-449b-4f4b-9db6-fd353d56501f). This will take you to the CEDAR login-in panel.
+1- Click on this link [CEDAR-to-NCBI SRA Pipeline](https://cedar.metadatacenter.org/dashboard?folderId=https:%2F%2Frepo.metadatacenter.net%2Ffolders%2F5b604291-690e-46a4-a154-f295d06f656b). If you aren't already logged in, this will take you to the CEDAR login-in panel (see above).
 
-2- If you are new user user, you have to create an account.
+2- If you are new user, you have to create an account.
 
-3- After login into the system, you will see CEDAR-NCBI template.
+3- After logging in into the system, you will see the 'CEDAR-NCBI Human Tissue' template.
 
-4- Right click on the template (CEDAR-NCBI SRA) file and click on the “populate” option from menu.
+4- Right click on the CEDAR-NCBI Human Tissue template document and click on the “populate” option from menu, or click on the metadata tag for that document.
 
-5- Try to enter metadata for the Tissue, Cell type and organism fields to see how these are controlled through ontologies.
+5- You can enter metadata for the Tissue, Cell type and Organism fields to see how these are controlled through ontologies.
 
 ### Citing the CEDAR-to-NCBI SRA Pipeline
 
