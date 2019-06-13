@@ -1,8 +1,8 @@
-## Welcome to the CEDAR-to-NCBI Data Submission Pipeline
+## Welcome to the CEDAR-to-NCBI_Human Data Submission Pipeline
 
 ### Introduction 
 
-The CEDAR-to-NCBI data submission pipeline helps investigators and curators to edit and validate ontology-controlled metadata, and it provides a seamless interface to transmit SRA datasets to the NCBI SRA and BioSample repositories from the CEDAR Workbench following the [BioSample Human package v1.0](https://www.ncbi.nlm.nih.gov/biosample/docs/packages/Human.1.0/).
+The CEDAR-to-NCBI_Human data submission pipeline helps investigators and curators to edit and validate ontology-controlled metadata, and it provides a seamless interface to transmit SRA datasets to the NCBI SRA and BioSample repositories from the CEDAR Workbench following the [BioSample Human package v1.0](https://www.ncbi.nlm.nih.gov/biosample/docs/packages/Human.1.0/).
 
 ### Do you have a CEDAR login? 
 
@@ -10,7 +10,7 @@ To use this pipeline, you will need an account on the CEDAR Workbench. If you do
 
 ### Summary
 
-1- Click on this link [CEDAR-to-NCBI Pipeline](https://cedar.metadatacenter.org/dashboard?folderId=https:%2F%2Frepo.metadatacenter.org%2Ffolders%2F5b604291-690e-46a4-a154-f295d06f656b). If you aren't already logged in, this will take you to the CEDAR login-in panel (see above).
+1- Click on this link [CEDAR-to-NCBI_Human Pipeline](https://cedar.metadatacenter.org/dashboard?folderId=https:%2F%2Frepo.metadatacenter.org%2Ffolders%2F5b604291-690e-46a4-a154-f295d06f656b). If you aren't already logged in, this will take you to the CEDAR login-in panel (see above).
 
 2- If you are new user, you have to create an account.
 
