@@ -10,17 +10,25 @@ To use this pipeline, you will need an account on the CEDAR Workbench. If you do
 
 ### Summary
 
-1- Click on this link [CEDAR-to-NCBI_Human Pipeline](https://cedar.metadatacenter.org/dashboard?folderId=https:%2F%2Frepo.metadatacenter.org%2Ffolders%2F5b604291-690e-46a4-a154-f295d06f656b). If you aren't already logged in, this will take you to the CEDAR login panel.
+1- Click on this link [CEDAR-to-NCBI_Human Pipeline](https://cedar.metadatacenter.org/instances/create/https://repo.metadatacenter.org/templates/dc3fa214-88f4-49dd-b56b-f4552b2d3474?folderId=https:%2F%2Frepo.metadatacenter.org%2Ffolders%2F5b604291-690e-46a4-a154-f295d06f656b). If you aren't already logged in, this will take you to the CEDAR login panel.
 
 <div align=center><img src="https://github.com/metadatacenter/pipelines/blob/master/images/cedar-to-ncbi/login.png" alt="CEDAR Login Panel" width="800"/></div>
 
 2- Log in to the CEDAR system if necessary. If you are a new user, you have to create an account. (See above for instructions to get a new account.)
 
+3- After logging in into the system, you will see the 'CEDAR-NCBI Human Tissue' template. Fill out the template fields with your metadata. Fields with an asterisk (*) are mandatory. Your submission will fail if any mandatory fields are not completed. If information is unavailable for any mandatory field, please enter ‘not collected’, ‘not applicable’ or ‘missing’ as appropriate.
+
 <div align=center><img src="https://github.com/metadatacenter/pipelines/blob/master/images/cedar-to-ncbi/metadata-1.png" alt="" width="800px"/></div>
 
 <div align=center><img src="https://github.com/metadatacenter/pipelines/blob/master/images/cedar-to-ncbi/metadata-2.png" alt="" width="800px"/></div>
 
+4- Once your metadata is complete, click on the 'Save' button to save your metadata into your workspace.
+
 <div align=center><img src="https://github.com/metadatacenter/pipelines/blob/master/images/cedar-to-ncbi/metadata-3.png" alt="" width="800px"/></div>
+
+5- Go to your workspace by clicking on the Workspace link, or just by going to [https://cedar.metadatacenter.org](https://cedar.metadatacenter.org)
+
+6- Right click on the CEDAR-NCBI Human Tissue template document and click on the “populate” option from menu, or click on the metadata tag for that document.
 
 <div align=center><img src="https://github.com/metadatacenter/pipelines/blob/master/images/cedar-to-ncbi/submit-1.png" alt="" width="500px"/></div>
 
@@ -33,9 +41,9 @@ To use this pipeline, you will need an account on the CEDAR Workbench. If you do
 <div align=center><img src="https://github.com/metadatacenter/pipelines/blob/master/images/cedar-to-ncbi/workspace-2.png" alt="" width="800"/></div>
 
 
-3- After logging in into the system, you will see the 'CEDAR-NCBI Human Tissue' template.
 
-4- Right click on the CEDAR-NCBI Human Tissue template document and click on the “populate” option from menu, or click on the metadata tag for that document.
+
+
 
 5- You can enter metadata for the Tissue, Cell type and Organism fields to see how these are controlled through ontologies.
 
