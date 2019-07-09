@@ -60,4 +60,4 @@ To be Updated
 
 ### Support or Contact
 
-Having trouble with NCBI submission process through our pipeline? Please email to [Marcos Martínez-Romero (mailto:marcosmr@stanford.edu) or to [Syed Ahmad Chan Bukhari](mailto:ahmad.chan@yale.edu) and we’ll help you sort it out.
+Having trouble with NCBI submission process through our pipeline? Please email to [Marcos Martínez-Romero] (mailto:marcosmr@stanford.edu) or to [Syed Ahmad Chan Bukhari](mailto:ahmad.chan@yale.edu) and we’ll help you sort it out.
