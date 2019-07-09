@@ -52,14 +52,7 @@ To use this pipeline, you will need an account on the CEDAR Workbench. If you do
 
 12 - 
 
-
-
-
-
-
-
-
-5- You can enter metadata for the Tissue, Cell type and Organism fields to see how these are controlled through ontologies.
+<div align=center><img src="https://github.com/metadatacenter/pipelines/blob/master/images/cedar-to-ncbi/messages-3.png" alt="" width="800"/></div>
 
 ### Citing the CEDAR-to-NCBI SRA Pipeline
 
