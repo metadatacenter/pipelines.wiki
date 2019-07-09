@@ -10,7 +10,7 @@ To use this pipeline, you will need an account on the CEDAR Workbench. If you do
 
 ### Summary
 
-1- Click on this link [CEDAR-to-NCBI_Human Pipeline](https://cedar.metadatacenter.org/instances/create/https://repo.metadatacenter.org/templates/dc3fa214-88f4-49dd-b56b-f4552b2d3474?folderId=https:%2F%2Frepo.metadatacenter.org%2Ffolders%2F5b604291-690e-46a4-a154-f295d06f656b). If you aren't already logged in, this will take you to the CEDAR login panel.
+1- Click on this link: [CEDAR-to-NCBI_Human Pipeline](https://cedar.metadatacenter.org/instances/create/https://repo.metadatacenter.org/templates/dc3fa214-88f4-49dd-b56b-f4552b2d3474?folderId=https:%2F%2Frepo.metadatacenter.org%2Ffolders%2F5b604291-690e-46a4-a154-f295d06f656b). If you aren't already logged in, this will take you to the CEDAR login panel.
 
 <div align=center><img src="https://github.com/metadatacenter/pipelines/blob/master/images/cedar-to-ncbi/login.png" alt="CEDAR Login Panel" width="800"/></div>
 
