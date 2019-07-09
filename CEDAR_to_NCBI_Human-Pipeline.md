@@ -14,7 +14,7 @@ To use this pipeline, you will need an account on the CEDAR Workbench. If you do
 
 <div align=center><img src="https://github.com/metadatacenter/pipelines/blob/master/images/cedar-to-ncbi/login.png" alt="CEDAR Login Panel" width="800"/></div>
 
-2. Log in to the CEDAR system if necessary. If you are a new user, you have to create an account. (See above for instructions to get a new account.)
+2. Log in to the CEDAR system if necessary. If you are a new user, you will have to create an account. (See above for instructions to get a new account.)
 
 3. After logging in into the system, you will see the 'CEDAR-NCBI Human Tissue' template. Fill out the template fields with your metadata. Fields with an asterisk (*) are mandatory. Your submission will fail if any mandatory fields are not completed. If information is unavailable for any mandatory field, please enter ‘not collected’, ‘not applicable’ or ‘missing’ as appropriate.
 
