@@ -20,13 +20,15 @@ To use this pipeline, you will need an account on the CEDAR Workbench. If you do
 
 <div align=center><img src="https://github.com/metadatacenter/pipelines/blob/master/images/cedar-to-ncbi/metadata-1.png" alt="" width="800px"/></div>
 
+4- Once your metadata is complete, click on the 'Save' button to save your metadata into your workspace.
+
 <div align=center><img src="https://github.com/metadatacenter/pipelines/blob/master/images/cedar-to-ncbi/metadata-2.png" alt="" width="800px"/></div>
 
-4- Once your metadata is complete, click on the 'Save' button to save your metadata into your workspace.
+5- You will see a message in a green box confirming that your metadata have been successfully saved, as well as a message in a yellow box letting you know that your metadata have been saved to your personal workspace.
 
 <div align=center><img src="https://github.com/metadatacenter/pipelines/blob/master/images/cedar-to-ncbi/metadata-3.png" alt="" width="800px"/></div>
 
-5- Go to your workspace by clicking on the Workspace link, or just by going to [https://cedar.metadatacenter.org](https://cedar.metadatacenter.org)
+6- Go to your personal workspace by clicking on the left arrow (top left corner) and then on the 'Workspace' link, or by just clicking on: [https://cedar.metadatacenter.org](https://cedar.metadatacenter.org).
 
 6- Right click on the CEDAR-NCBI Human Tissue template document and click on the “populate” option from menu, or click on the metadata tag for that document.
 
