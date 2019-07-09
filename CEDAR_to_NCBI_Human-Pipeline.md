@@ -50,7 +50,7 @@ To use this pipeline, you will need an account on the CEDAR Workbench. If you do
 
 <div align=center><img src="https://github.com/metadatacenter/pipelines/blob/master/images/cedar-to-ncbi/submit-3.png" alt="" width="500"/></div>
 
-12 - 
+12- Note that the submission may take several hours or even days to be processed by the NCBI. Meanwhile, you will receive status messages about your submission in your workspace (messages icon).
 
 <div align=center><img src="https://github.com/metadatacenter/pipelines/blob/master/images/cedar-to-ncbi/workspace-3.png" alt="" width="800"/></div>
 
@@ -60,4 +60,4 @@ To be Updated
 
 ### Support or Contact
 
-Having trouble with NCBI submission process through our pipeline? Please email to [Syed Ahmad Chan Bukhari](mailto:ahmad.chan@yale.edu) or to [Marcos Martínez-Romero](mailto:marcosmr@stanford.edu) and we’ll help you sort it out.
+Having trouble with NCBI submission process through our pipeline? Please email to [Marcos Martínez-Romero (mailto:marcosmr@stanford.edu) or to [Syed Ahmad Chan Bukhari](mailto:ahmad.chan@yale.edu) and we’ll help you sort it out.
