@@ -30,17 +30,29 @@ To use this pipeline, you will need an account on the CEDAR Workbench. If you do
 
 6- Go to your personal workspace by clicking on the left arrow (top left corner) and then on the 'Workspace' link, or by just clicking on: [https://cedar.metadatacenter.org](https://cedar.metadatacenter.org).
 
-6- Right click on the CEDAR-NCBI Human Tissue template document and click on the “populate” option from menu, or click on the metadata tag for that document.
-
-<div align=center><img src="https://github.com/metadatacenter/pipelines/blob/master/images/cedar-to-ncbi/submit-1.png" alt="" width="500px"/></div>
-
-<div align=center><img src="https://github.com/metadatacenter/pipelines/blob/master/images/cedar-to-ncbi/submit-2.png" alt="" width="500"/></div>
-
-<div align=center><img src="https://github.com/metadatacenter/pipelines/blob/master/images/cedar-to-ncbi/submit-3.png" alt="" width="500"/></div>
+7- Once in your workspace, you will see a metadata file called 'CEDAR-NCBI Human Tissue metadata'. That file contains the metadata that you have just created and that you want to submit to the NCBI. Click on the three vertical dots on the top-right corner of the file icon to see the available file options.
 
 <div align=center><img src="https://github.com/metadatacenter/pipelines/blob/master/images/cedar-to-ncbi/workspace-1.png" alt="" width="800"/></div>
 
+8- Click on the 'Submit' option to open the submission dialog.
+
 <div align=center><img src="https://github.com/metadatacenter/pipelines/blob/master/images/cedar-to-ncbi/workspace-2.png" alt="" width="800"/></div>
+
+9- The 'NCBI (Human Tissue)' option will be automatically selected. Click on 'Next' to go to the next step.
+
+<div align=center><img src="https://github.com/metadatacenter/pipelines/blob/master/images/cedar-to-ncbi/submit-1.png" alt="" width="500px"/></div>
+
+10- Click on the 'Select Files' button to upload the data files. Note that the names of the selected files must match the names in the metadata file. Otherwise, you will receive an error message when trying to start the submission.
+
+<div align=center><img src="https://github.com/metadatacenter/pipelines/blob/master/images/cedar-to-ncbi/submit-2.png" alt="" width="500"/></div>
+
+11- Click on the 'Submit' button to start the submission. If there are not validation errors, the selected data files and the corresponding metadata will be uploaded to the NCBI servers.
+
+<div align=center><img src="https://github.com/metadatacenter/pipelines/blob/master/images/cedar-to-ncbi/submit-3.png" alt="" width="500"/></div>
+
+12 - 
+
+
 
 
 
