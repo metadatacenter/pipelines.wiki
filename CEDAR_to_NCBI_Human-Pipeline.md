@@ -52,7 +52,7 @@ To use this pipeline, you will need an account on the CEDAR Workbench. If you do
 
 12 - 
 
-<div align=center><img src="https://github.com/metadatacenter/pipelines/blob/master/images/cedar-to-ncbi/messages-3.png" alt="" width="800"/></div>
+<div align=center><img src="https://github.com/metadatacenter/pipelines/blob/master/images/cedar-to-ncbi/workspace-3.png" alt="" width="800"/></div>
 
 ### Citing the CEDAR-to-NCBI SRA Pipeline
 
