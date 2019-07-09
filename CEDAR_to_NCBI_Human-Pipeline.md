@@ -12,6 +12,8 @@ To use this pipeline, you will need an account on the CEDAR Workbench. If you do
 
 1- Click on this link [CEDAR-to-NCBI_Human Pipeline](https://cedar.metadatacenter.org/dashboard?folderId=https:%2F%2Frepo.metadatacenter.org%2Ffolders%2F5b604291-690e-46a4-a154-f295d06f656b). If you aren't already logged in, this will take you to the CEDAR login panel.
 
+[[/pipelines/images/cedar-to-ncbi/login.png|Login]]
+
 2- Log in to the CEDAR system if necessary. If you are a new user, you have to create an account. (See above for instructions to get a new account.)
 
 3- After logging in into the system, you will see the 'CEDAR-NCBI Human Tissue' template.
