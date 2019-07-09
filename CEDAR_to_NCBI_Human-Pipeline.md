@@ -8,7 +8,7 @@ The CEDAR-to-NCBI_Human data submission pipeline helps investigators and curator
 
 To use this pipeline, you will need an account on the CEDAR Workbench. If you do not have one, you can [create one](https://auth.metadatacenter.org/auth/realms/CEDAR/login-actions/registration?client_id=cedar-angular-app).
 
-### Summary
+### Submission Steps
 
 1. Click on this link: [CEDAR-to-NCBI_Human Pipeline](https://cedar.metadatacenter.org/instances/create/https://repo.metadatacenter.org/templates/dc3fa214-88f4-49dd-b56b-f4552b2d3474?folderId=https:%2F%2Frepo.metadatacenter.org%2Ffolders%2F5b604291-690e-46a4-a154-f295d06f656b). If you aren't already logged in, this will take you to the CEDAR login panel.
 
